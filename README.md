@@ -1,4 +1,4 @@
-# av-site
+# www.alisonvermaat.com
 
 This repository contains the source files for **alisonvermaat.com**, the portfolio website for stylist **Alison Vermaat** in Montreal.  
 The project is structured so that *all content and metadata live in Markdown/YAML*, and the final HTML pages in `site/` can be built or updated from that source.
@@ -8,7 +8,7 @@ The project is structured so that *all content and metadata live in Markdown/YAM
 ## 📁 Project Structure
 
 ```
-alisonvermaat-site/
+www.alisonvermaat.com/
   content/
     media.yml              # Central index of all images and metadata
     images-master.md       # References to portraits, certificate, hero images
