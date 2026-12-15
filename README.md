@@ -1,133 +1,81 @@
 # www.alisonvermaat.com
 
-This repository contains the source files for **alisonvermaat.com**, the portfolio website for stylist **Alison Vermaat** in Montreal.  
-The project is structured so that *all content and metadata live in Markdown/YAML*, and the final HTML pages in `site/` can be built or updated from that source.
+Source for **[alisonvermaat.com](https://alisonvermaat.com)**, the website of Montréal hairstylist **Alison Vermaat**. It's a small static site in English, French and German, hosted on GitHub Pages.
 
 ---
 
-## 📁 Project Structure
+## 📁 Project structure
 
 ```
 www.alisonvermaat.com/
-  content/
-    media.yml              # Central index of all images and metadata
-    images-master.md       # References to portraits, certificate, hero images
-    portfolio-images.md    # Gallery/portfolio ordering
-    booking.md             # Square booking URL + CTA text
-    bio.md                 # Short + long biography text
-  assets/
-    images/                # Web-ready images only (JPG/PNG/WebP)
-  site/
-    index.html             # Main homepage (generated or edited by hand)
-    about.html             # About page
-    portfolio.html         # Portfolio / gallery page
+  content/                 # Page copy in Markdown (reference text, not built)
+    index.md               # Home page (EN)
+    about.md               # About page (EN)
+    fr/index.md, fr/about.md
+    de/index.md, de/about.md
+    media.yml              # Index of site images and their metadata
+  docs/                    # The live website, published by GitHub Pages
+    index.html             # Home (EN)
+    about.html             # About (EN)
+    fr/                    # French pages (index.html, about.html)
+    de/                    # German pages (index.html, about.html)
+    404.html               # Trilingual "page not found" page
+    CNAME                  # Custom domain: alisonvermaat.com
+    assets/
+      styles.css           # Shared stylesheet
+      alison-vermaat.vcf   # Downloadable contact card
+      images/              # Portraits, favicons/icons, Open Graph image
   README.md
 ```
 
 ---
 
-## 🖼 Image Workflow
+## ✏️ How the site is edited
 
-### **Where images live**
-- All *web-ready* images go in:  
-  `assets/images/`
+There is **no build step**. The HTML in `docs/` is written and maintained by hand.
 
-- **Do not store TIFFs or giant source files** in the repo.  
-  Keep high-resolution masters separately.
+The Markdown files in `content/` hold the same text as the pages. They're kept as a readable record of the copy, but **changing them does not change the website**. To update the site:
 
-### **Image formats**
-- Portfolio photos → **WebP**
-- Portraits → **WebP**
-- Certificate scan → **JPEG**
-- Logos → **PNG** or **SVG**
-
----
-
-## 🧩 `media.yml` — Master Image Index
-
-All image metadata is stored in:
+1. Edit the page in `docs/` (and its FR/DE versions if the text appears there too).
+2. Update the matching file in `content/` so the copy stays in sync.
+3. Commit and push to `main`. GitHub Pages republishes within a minute or two.
 
 ```
-content/media.yml
+git add .
+git commit -m "Describe the change"
+git push
 ```
 
-Each image entry uses a predictable structure:
+---
 
-```yaml
-images:
-  portrait_main:
-    file: assets/images/portrait-main.webp
-    date: 2025-01-10
-    location: Montreal
-    alt: Portrait of Alison Vermaat.
-    caption: Alison in her Montreal studio.
-    roles: [hero, about-page]
-    tags: []
-```
+## 🖼 Images
 
-### What this gives you
-- One central place to edit image info  
-- HTML pages can reference images by **key**, not by path  
-- Easy to generate galleries, hero images, and sections
+- Web-ready images live in `docs/assets/images/`. Don't commit large originals (TIFFs, RAW files).
+- `content/media.yml` lists each image with its alt text, caption, date, location and role (hero, about page, nav, head, …). File paths in it are relative to `docs/`.
+- The HTML references images by path directly; `media.yml` is documentation and isn't read by the pages.
+- `ogImage_1200_630.jpg` is the social-sharing preview image (Open Graph).
 
 ---
 
-## 🧾 Markdown Files
+## 🌐 Languages
 
-### **`content/images-master.md`**
-References key images:
-
-```md
-hero: portrait_main
-certificate: hwk_certificate
-```
-
-### **`content/portfolio-images.md`**
-Defines gallery order:
-
-```md
-- work_2023_montreal_updo
-- work_2020_montreal_color
-- work_2018_berlin_bob
-```
-
-### **`content/booking.md`**
-Contains Square booking URL and CTA text.
-
-### **`content/bio.md`**
-Contains both short and long biography formats.
+- English pages are at the root of `docs/`, French under `docs/fr/`, German under `docs/de/`.
+- Pages point to their translations with `hreflang` tags and have an EN / FR / DE switcher in the header.
+- On the English home page, a script picks a language from the visitor's browser on first visit and remembers it in a `lang_pref` cookie (one year). Clicking a language link updates that cookie.
+- `404.html` contains the message in all three languages, shows the one matching the browser, and has its own switcher.
 
 ---
 
-## 🌐 `site/` Directory
+## 🔎 SEO and tracking
 
-Holds the *actual website pages* (`index.html`, `about.html`, `portfolio.html`).
-
-These pages can be generated from the content files, or edited manually.
-
----
-
-## 🧪 Workflow for Editing Content
-
-1. Add or optimize image files → `assets/images/`
-2. Add matching metadata → `content/media.yml`
-3. Reference images → `content/images-master.md` or `content/portfolio-images.md`
-4. Commit and push:
-   ```
-   git add .
-   git commit -m "Update images and metadata"
-   git push
-   ```
-5. Update HTML in `/site` as needed.
+- The English home page and the About pages include JSON-LD structured data (`LocalBusiness`, `Person`, `Organization`).
+- Every page except the 404 has Open Graph tags for social previews.
+- Google Tag Manager (`GTM-ML8NBLZ9`) is installed on the English home page (`docs/index.html`) only.
 
 ---
 
-## 🛠 Future Enhancements (Optional)
+## 🚀 Hosting
 
-- Build script to generate HTML automatically from Markdown/YAML  
-- Minimize images on import  
-- Deploy using GitHub Pages  
-
----
-
-This project is built so that **content is completely decoupled from layout**, making it easy to edit or rebuild the site without touching HTML.
+- GitHub Pages, publishing the `docs/` folder of the `main` branch.
+- Custom domain `alisonvermaat.com` (set in `docs/CNAME`); `www.alisonvermaat.com` redirects to it. HTTPS is enforced.
+- Bookings go through Square; the booking links are in the page HTML.
