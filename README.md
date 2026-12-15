@@ -1,4 +1,4 @@
-# www.alisonvermaat.com
+# alisonvermaat.com
 
 Source for **[alisonvermaat.com](https://alisonvermaat.com)**, the website of Montréal hairstylist **Alison Vermaat**. It's a small static site in English, French and German, hosted on GitHub Pages.
 
@@ -7,7 +7,7 @@ Source for **[alisonvermaat.com](https://alisonvermaat.com)**, the website of Mo
 ## 📁 Project structure
 
 ```
-www.alisonvermaat.com/
+alisonvermaat.com/
   content/                 # Page copy in Markdown (reference text, not built)
     index.md               # Home page (EN)
     about.md               # About page (EN)
