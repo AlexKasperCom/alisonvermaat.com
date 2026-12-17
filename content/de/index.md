@@ -27,7 +27,7 @@ Bitte buchen Sie alle Termine, einschließlich Farbberatungen, über den [Buchun
 
 **Standort**  
 Mekka System  
-4817 Boul. Saint-Laurent, Suite 2  
+4817 Boul. Saint-Laurent  
 Plateau-Mont-Royal  
 Montreal, QC H2T 1R6  
 [Auf Google Maps ansehen](https://maps.app.goo.gl/1p2xYWbR5gcH4Tza8)
