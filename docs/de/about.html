@@ -4,58 +4,106 @@
   <meta charset="utf-8" />
   <title>Über mich – Alison Vermaat</title>
 
-  <!-- Canonical URL -->
-  <link rel="canonical" href="https://alisonvermaat.com/de/about.html" />
-
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Erfahren Sie mehr über die Hairstylistin Alison Vermaat aus Montréal, ihren internationalen Werdegang und ihre professionelle Erfahrung." />
 
   <!-- Styles -->
   <link rel="stylesheet" href="../assets/styles.css?v=4" />
 
-  <!-- Language Alternate -->
-  <link rel="alternate" hreflang="en" href="https://alisonvermaat.com/about.html" />
-  <link rel="alternate" hreflang="fr" href="https://alisonvermaat.com/fr/about.html" />
-
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../assets/images/icon_0032.png"/>
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Über mich – Alison Vermaat"/>
-  <meta property="og:description" content="Entdecken Sie den Werdegang von Alison Vermaat, Hairstylistin in Montréal, ausgebildet in Kanada und mit Berufserfahrung in Europa."/>
-  <meta property="og:image" content="https://alisonvermaat.com/assets/images/ogImage_1200_630.jpg"/>
-  <meta property="og:url" content="https://alisonvermaat.com/de/about.html"/>
-  <meta property="og:type" content="profile"/>
+<!-- SEO: canonical + language alternates -->
+<link rel="canonical" href="https://alisonvermaat.com/de/about.html"/>
+<link rel="alternate" hreflang="en" href="https://alisonvermaat.com/about.html"/>
+<link rel="alternate" hreflang="fr" href="https://alisonvermaat.com/fr/about.html"/>
+<link rel="alternate" hreflang="de" href="https://alisonvermaat.com/de/about.html"/>
+<link rel="alternate" hreflang="x-default" href="https://alisonvermaat.com/about.html"/>
 
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Über mich – Alison Vermaat"/>
-  <meta name="twitter:description" content="Erfahren Sie mehr über die internationale Erfahrung und berufliche Laufbahn von Alison Vermaat, Hairstylistin in Montréal."/>
-  <meta name="twitter:image" content="https://alisonvermaat.com/assets/images/ogImage_1200_630.jpg"/>
+<!-- Open Graph -->
+<meta property="og:site_name" content="Alison Vermaat"/>
+<meta property="og:title" content="Über mich – Alison Vermaat"/>
+<meta property="og:description" content="Entdecken Sie den Werdegang von Alison Vermaat, Hairstylistin in Montréal, ausgebildet in Kanada und mit Berufserfahrung in Europa."/>
+<meta property="og:url" content="https://alisonvermaat.com/de/about.html"/>
+<meta property="og:type" content="profile"/>
+<meta property="og:locale" content="de_DE"/>
+<meta property="og:locale:alternate" content="en_CA"/>
+<meta property="og:locale:alternate" content="fr_CA"/>
+<meta property="og:image" content="https://alisonvermaat.com/assets/images/ogImage_1200_630.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Porträt von Alison Vermaat, Hairstylistin in Montréal"/>
 
-  <!-- Structured Data (Person) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Alison Vermaat",
-    "jobTitle": "Hairstylistin",
-    "gender": "Female",
-    "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
-    "url": "https://alisonvermaat.com/de/about.html",
-    "email": "mailto:alisonvermaat@gmail.com",
-    "telephone": "+1-514-242-8471",
-    "sameAs": [
-      "https://www.instagram.com/alisonvermaat/",
-      "https://www.facebook.com/AlisonVermaatHair/"
-    ],
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Mekka System",
-      "url": "https://mekkasystem.com"
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Über mich – Alison Vermaat"/>
+<meta name="twitter:description" content="Erfahren Sie mehr über die internationale Erfahrung und berufliche Laufbahn von Alison Vermaat, Hairstylistin in Montréal."/>
+<meta name="twitter:image" content="https://alisonvermaat.com/assets/images/ogImage_1200_630.jpg"/>
+<meta name="twitter:image:alt" content="Porträt von Alison Vermaat, Hairstylistin in Montréal"/>
+
+<!-- Structured data (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://alisonvermaat.com/#website",
+      "url": "https://alisonvermaat.com/",
+      "name": "Alison Vermaat",
+      "description": "Alison Vermaat, Hairstylistin in Montréal: Farbservices und präzise Haarschnitte, nach Vereinbarung bei Mekka System.",
+      "inLanguage": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "publisher": {
+        "@id": "https://alisonvermaat.com/#person"
+      }
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://alisonvermaat.com/de/about.html#webpage",
+      "url": "https://alisonvermaat.com/de/about.html",
+      "name": "Über mich – Alison Vermaat",
+      "description": "Erfahren Sie mehr über die Hairstylistin Alison Vermaat aus Montréal, ihren internationalen Werdegang und ihre professionelle Erfahrung.",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://alisonvermaat.com/#website"
+      },
+      "about": {
+        "@id": "https://alisonvermaat.com/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+        "caption": "Porträt von Alison Vermaat, Hairstylistin in Montréal"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://alisonvermaat.com/#person",
+      "name": "Alison Vermaat",
+      "jobTitle": "Hairstylistin",
+      "gender": "Female",
+      "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+      "url": "https://alisonvermaat.com/de/about.html",
+      "email": "mailto:alisonvermaat@gmail.com",
+      "telephone": "+1-514-242-8471",
+      "sameAs": [
+        "https://www.instagram.com/alisonvermaat/",
+        "https://www.facebook.com/AlisonVermaatHair/",
+        "https://www.linkedin.com/in/alison-vermaat-60738720/"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Mekka System",
+        "url": "https://mekkasystem.com"
+      }
     }
-  }
-  </script>
+  ]
+}
+</script>
 
 </head>
 <body>

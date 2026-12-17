@@ -12,92 +12,144 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <title>Alison Vermaat – Montréal Hairstylist</title>
 
-<!-- Canonical URL -->
-<link rel="canonical" href="https://alisonvermaat.com/index.html" />
-
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="description" content="Professional hairstylist in Montréal specializing in colour services and precision cuts. Appointment-only services at Mekka System on Saint-Laurent. Book online or contact Alison directly."/>
 
 <!-- Styles -->
 <link rel="stylesheet" href="assets/styles.css?v=4"/>
 
-<!-- Language -->
-<link rel="alternate" hreflang="fr" href="https://alisonvermaat.com/fr/index.html" />
-<link rel="alternate" hreflang="de" href="https://alisonvermaat.com/de/index.html" />
-
 <!-- Favicon -->
 <link rel="icon" type="image/png" href="assets/images/icon_0032.png"/>
 
+<!-- SEO: canonical + language alternates -->
+<link rel="canonical" href="https://alisonvermaat.com/"/>
+<link rel="alternate" hreflang="en" href="https://alisonvermaat.com/"/>
+<link rel="alternate" hreflang="fr" href="https://alisonvermaat.com/fr/"/>
+<link rel="alternate" hreflang="de" href="https://alisonvermaat.com/de/"/>
+<link rel="alternate" hreflang="x-default" href="https://alisonvermaat.com/"/>
+
 <!-- Open Graph -->
+<meta property="og:site_name" content="Alison Vermaat"/>
 <meta property="og:title" content="Alison Vermaat – Montréal Hairstylist"/>
 <meta property="og:description" content="Colour services and precision cuts in Montréal. Appointment-only services at Mekka System."/>
-<meta property="og:image" content="https://alisonvermaat.com/assets/images/ogImage_1200_630.jpg"/>
 <meta property="og:url" content="https://alisonvermaat.com/"/>
 <meta property="og:type" content="website"/>
+<meta property="og:locale" content="en_CA"/>
+<meta property="og:locale:alternate" content="fr_CA"/>
+<meta property="og:locale:alternate" content="de_DE"/>
+<meta property="og:image" content="https://alisonvermaat.com/assets/images/ogImage_1200_630.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Portrait of Alison Vermaat, hairstylist in Montréal"/>
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Alison Vermaat – Montréal Hairstylist"/>
 <meta name="twitter:description" content="Colour services and precision cuts in Montréal."/>
 <meta name="twitter:image" content="https://alisonvermaat.com/assets/images/ogImage_1200_630.jpg"/>
+<meta name="twitter:image:alt" content="Portrait of Alison Vermaat, hairstylist in Montréal"/>
 
-<!-- Structured Data (JSON-LD for LLMs + SEO) -->
+<!-- Structured data (JSON-LD) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Alison Vermaat",
-  "jobTitle": "Hairstylist",
-  "gender": "Female",
-  "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
-  "url": "https://alisonvermaat.com",
-  "email": "mailto:alisonvermaat@gmail.com",
-  "telephone": "+1-514-242-8471",
-  "sameAs": [
-    "https://www.instagram.com/alisonvermaat/",
-    "https://www.facebook.com/AlisonVermaatHair/"
-  ],
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Mekka System",
-    "url": "https://mekkasystem.com"
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://alisonvermaat.com/#website",
+      "url": "https://alisonvermaat.com/",
+      "name": "Alison Vermaat",
+      "description": "Montréal hairstylist Alison Vermaat: colour services and precision cuts, by appointment at Mekka System.",
+      "inLanguage": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "publisher": {
+        "@id": "https://alisonvermaat.com/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://alisonvermaat.com/#webpage",
+      "url": "https://alisonvermaat.com/",
+      "name": "Alison Vermaat – Montréal Hairstylist",
+      "description": "Professional hairstylist in Montréal specializing in colour services and precision cuts. Appointment-only services at Mekka System on Saint-Laurent. Book online or contact Alison directly.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://alisonvermaat.com/#website"
+      },
+      "about": {
+        "@id": "https://alisonvermaat.com/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+        "caption": "Portrait of Alison Vermaat, hairstylist in Montréal"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://alisonvermaat.com/#person",
+      "name": "Alison Vermaat",
+      "jobTitle": "Hairstylist",
+      "gender": "Female",
+      "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+      "url": "https://alisonvermaat.com/about.html",
+      "email": "mailto:alisonvermaat@gmail.com",
+      "telephone": "+1-514-242-8471",
+      "sameAs": [
+        "https://www.instagram.com/alisonvermaat/",
+        "https://www.facebook.com/AlisonVermaatHair/",
+        "https://www.linkedin.com/in/alison-vermaat-60738720/"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Mekka System",
+        "url": "https://mekkasystem.com"
+      }
+    },
+    {
+      "@type": "HairSalon",
+      "@id": "https://alisonvermaat.com/#business",
+      "name": "Alison Vermaat Hairstyling",
+      "description": "Montréal hairstylist Alison Vermaat: colour services and precision cuts, by appointment at Mekka System.",
+      "url": "https://alisonvermaat.com/",
+      "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+      "telephone": "+1-514-242-8471",
+      "email": "alisonvermaat@gmail.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4817 Boul. Saint-Laurent",
+        "addressLocality": "Montréal",
+        "addressRegion": "QC",
+        "postalCode": "H2T 1R6",
+        "addressCountry": "CA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 45.5207,
+        "longitude": -73.5931
+      },
+      "hasMap": "https://maps.app.goo.gl/1p2xYWbR5gcH4Tza8",
+      "employee": {
+        "@id": "https://alisonvermaat.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/alisonvermaat/",
+        "https://www.facebook.com/AlisonVermaatHair/",
+        "https://www.linkedin.com/in/alison-vermaat-60738720/"
+      ],
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": "https://book.squareup.com/appointments/a61c18f4-47b8-4120-b213-162e80418e71/location/083S261VAGXM2/services?team_member_id=TMOB4-MGZw8AaShi"
+      }
+    }
+  ]
 }
 </script>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Alison Vermaat Hairstyling",
-  "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "4817 Boul. Saint-Laurent",
-    "addressLocality": "Montréal",
-    "addressRegion": "QC",
-    "postalCode": "H2T 1R6",
-    "addressCountry": "CA"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 45.5207,
-    "longitude": -73.5931
-  },
-  "telephone": "+1-514-242-8471",
-  "priceRange": "$$",
-  "url": "https://alisonvermaat.com",
-  "sameAs": [
-    "https://www.instagram.com/alisonvermaat/",
-    "https://www.facebook.com/AlisonVermaatHair/"
-  ],
-  "makesOffer": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "url": "https://book.squareup.com/appointments/a61c18f4-47b8-4120-b213-162e80418e71/location/083S261VAGXM2/services?team_member_id=TMOB4-MGZw8AaShi"
-  }
-}
-</script>
 <!-- Change to user preferred language  -->
 <script>
 (function() {
@@ -200,7 +252,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div class="hero-photo">
-      <img src="assets/images/alison-headshot-cropped.png" alt="Hairstyling by Alison Vermaat"/>
+      <img src="assets/images/alison-headshot-cropped.png" alt="Portrait of Alison Vermaat, hairstylist in Montréal"/>
     </div>
 
   </div>

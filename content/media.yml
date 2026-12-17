@@ -7,7 +7,9 @@ images:
     file: assets/images/alison-headshot-cropped.png
     date: 2011
     location: Montreal
-    alt: Portrait of Alison Vermaat, hairdresser in Montreal.
+    alt: Portrait of Alison Vermaat, hairstylist in Montréal
+    alt_fr: Portrait d’Alison Vermaat, coiffeuse à Montréal
+    alt_de: Porträt von Alison Vermaat, Hairstylistin in Montréal
     caption: Alison Vermaat in her Montreal studio.
     roles: [hero, about-page]
 

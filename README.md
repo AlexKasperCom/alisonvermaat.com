@@ -68,8 +68,11 @@ git push
 
 ## 🔎 SEO and tracking
 
-- The English home page and the About pages include JSON-LD structured data (`LocalBusiness`, `Person`, `Organization`).
-- Every page except the 404 has Open Graph tags for social previews.
+- Canonical URLs: `https://alisonvermaat.com/`, `/fr/`, `/de/` for the home pages and `/about.html`, `/fr/about.html`, `/de/about.html` for About. Every page's `<link rel="canonical">` and `og:url` point to itself.
+- Every page lists all three languages plus `x-default` (English) as `hreflang` alternates. `docs/sitemap.xml` lists the same alternates, and `docs/robots.txt` points to the sitemap. Update all three places when you add a page.
+- Each page has its own title and meta description, Open Graph and Twitter tags (with `og:locale` and `og:locale:alternate`), and a JSON-LD `@graph` in its language (`WebSite`, `WebPage`/`AboutPage`, `Person`; home pages also have `HairSalon`).
+- Image alt text is translated per language; `content/media.yml` holds the alt text in each language.
+- `404.html` is `noindex` and is not in the sitemap.
 - Google Tag Manager (`GTM-ML8NBLZ9`) is installed on the English home page (`docs/index.html`) only.
 
 ---
