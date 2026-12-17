@@ -73,7 +73,8 @@ git push
 - Each page has its own title and meta description, Open Graph and Twitter tags (with `og:locale` and `og:locale:alternate`), and a JSON-LD `@graph` in its language (`WebSite`, `WebPage`/`AboutPage`, `Person`; home pages also have `HairSalon`).
 - Image alt text is translated per language; `content/media.yml` holds the alt text in each language.
 - `404.html` is `noindex` and is not in the sitemap.
-- Google Tag Manager (`GTM-ML8NBLZ9`) is installed on the English home page (`docs/index.html`) only.
+- Google Tag Manager (`GTM-ML8NBLZ9`) is installed on every page except the 404.
+- The hero portrait is served as WebP (`alison-headshot.webp`) with a JPEG fallback (`alison-headshot.jpg`); keep new images small (well under 200 KB).
 
 ---
 

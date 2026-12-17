@@ -84,7 +84,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+        "url": "https://alisonvermaat.com/assets/images/alison-headshot.jpg",
         "caption": "Portrait of Alison Vermaat, hairstylist in Montréal"
       }
     },
@@ -94,7 +94,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "Alison Vermaat",
       "jobTitle": "Hairstylist",
       "gender": "Female",
-      "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+      "image": "https://alisonvermaat.com/assets/images/alison-headshot.jpg",
       "url": "https://alisonvermaat.com/about.html",
       "email": "mailto:alisonvermaat@gmail.com",
       "telephone": "+1-514-242-8471",
@@ -115,7 +115,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "Alison Vermaat Hairstyling",
       "description": "Montréal hairstylist Alison Vermaat: colour services and precision cuts, by appointment at Mekka System.",
       "url": "https://alisonvermaat.com/",
-      "image": "https://alisonvermaat.com/assets/images/alison-headshot-cropped.png",
+      "image": "https://alisonvermaat.com/assets/images/alison-headshot.jpg",
       "telephone": "+1-514-242-8471",
       "email": "alisonvermaat@gmail.com",
       "priceRange": "$$",
@@ -133,6 +133,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "longitude": -73.5931
       },
       "hasMap": "https://maps.app.goo.gl/1p2xYWbR5gcH4Tza8",
+      "areaServed": [
+        {"@type": "Place", "name": "Plateau-Mont-Royal"},
+        {"@type": "Place", "name": "Mile End"},
+        {"@type": "City", "name": "Montréal"}
+      ],
       "employee": {
         "@id": "https://alisonvermaat.com/#person"
       },
@@ -242,7 +247,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <p class="hero-text">
         Alison is an experienced stylist based in Montréal, offering thoughtful colour services and precision cuts
-        in a calm, appointment-only setting.
+        in a calm, appointment-only setting on Saint-Laurent, in the Plateau near Mile End.
       </p>
 
       <div class="hero-actions">
@@ -252,7 +257,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div class="hero-photo">
-      <img src="assets/images/alison-headshot-cropped.png" alt="Portrait of Alison Vermaat, hairstylist in Montréal"/>
+      <picture>
+        <source srcset="assets/images/alison-headshot.webp" type="image/webp"/>
+        <img src="assets/images/alison-headshot.jpg" alt="Portrait of Alison Vermaat, hairstylist in Montréal" width="1082" height="985" fetchpriority="high"/>
+      </picture>
     </div>
 
   </div>
@@ -297,6 +305,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="contact-item">
           Mekka System<br>
           4817 Boul. Saint-Laurent<br>
+          Plateau-Mont-Royal<br>
           Montréal, QC H2T 1R6<br>
           <a href="https://maps.app.goo.gl/1p2xYWbR5gcH4Tza8" target="_blank" rel="noopener">View on Google Maps</a>
         </div>
