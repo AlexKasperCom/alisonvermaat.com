@@ -26,7 +26,7 @@ Please schedule all appointments, including colour consultations, through the [b
 
 **Location**  
 Mekka System  
-4817 Boul. Saint-Laurent  
+4817 Boul. Saint-Laurent, Suite 2  
 Plateau-Mont-Royal  
 Montréal, QC H2T 1R6  
 [View on Google Maps](https://maps.app.goo.gl/1p2xYWbR5gcH4Tza8)
